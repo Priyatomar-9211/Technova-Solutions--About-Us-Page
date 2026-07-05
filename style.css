@@ -1,0 +1,123 @@
+/* Body */
+
+body {
+    margin: 0;
+    background-color: #FFF8E7;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #4E342E;
+}
+
+/* Header */
+
+header {
+    background-color: #5D4037;
+    color: #FFF8E7;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Company Name */
+
+#company-name {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #8D6E63;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #FFF8E7;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #FFD54F;
+}
+
+/* Main */
+
+main {
+    padding: 20px;
+}
+
+/* Sections */
+
+section {
+    background-color: #FFFDF7;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #D7CCC8;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #5D4037;
+    font-size: 28px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* Services */
+
+ul {
+    line-height: 2;
+    font-size: 18px;
+}
+
+/* Contact */
+
+address {
+    font-style: normal;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+address a {
+    color: #6D4C41;
+    text-decoration: none;
+}
+
+address a:hover {
+    color: #BF360C;
+}
+
+/* Footer */
+
+footer {
+    background-color: #5D4037;
+    color: #FFF8E7;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+
+@media screen and (max-width:768px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    #company-name {
+        font-size: 30px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+}
